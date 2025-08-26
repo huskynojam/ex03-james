@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let minutes = parseInt(prompt("Enter number of call minutes:"));
+      let bill = 0;
+
+      if (minutes <= 50) {
+        bill = minutes * 1000;
+      } else if (minutes <= 200) {
+        bill = 50 * 1000 + (minutes - 50) * 800;
+      } else {
+        bill = 50 * 1000 + 150 * 800 + (minutes - 200) * 600;
+      }
+
+      console.log("Total phone bill:", bill);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let sales = parseFloat(prompt("Enter sales amount:"));
+      let commission = 0;
+
+      if (sales >= 100000000) {
+        commission = sales * 0.05;
+      } else if (sales >= 50000000) {
+        commission = sales * 0.03;
+      } else {
+        commission = sales * 0.01;
+      }
+
+      console.log("Commission earned:", commission);
+    </script>
+  </body>
+</html>
